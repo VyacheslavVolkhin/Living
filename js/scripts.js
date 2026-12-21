@@ -594,6 +594,17 @@ document.addEventListener("DOMContentLoaded", function() {
 	}
 
 
+	//tooltip
+	tippy('[data-tooltip]', {
+			content(reference) {
+			const dataTitle = reference.getAttribute('data-tooltip');
+			return dataTitle;
+		},
+		allowHTML: true,
+		placement: 'bottom' 
+	});
+
+
 	//sort field
 	const sortBlocks = document.querySelectorAll('.frm-field-select.js-popup-wrap');
 
