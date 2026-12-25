@@ -1323,6 +1323,10 @@ html.with-fancybox body.hide-scrollbar {
   .header .menu-inner-wrap:before {
     display: none;
   }
+  .header .menu-inner-wrap .contacts-inner-wrap {
+    border-top: 1px solid var(--clr-border-att);
+    margin-top: 8px;
+  }
   .header .menu-content-block {
     margin-top: 10px;
     display: none;
@@ -1362,7 +1366,7 @@ html.with-fancybox body.hide-scrollbar {
   .header .menu-inner-wrap .cnt-wrap {
     padding-left: 15px;
     padding-right: 15px;
-    text-align: left;
+    text-align: center;
   }
   .header .soc-wrap {
     width: 100%;
@@ -1370,10 +1374,14 @@ html.with-fancybox body.hide-scrollbar {
     padding: 15px 10px 0 10px;
     -ms-flex-wrap: wrap;
     flex-wrap: wrap;
-    -webkit-box-pack: start;
-    -ms-flex-pack: start;
-    justify-content: flex-start;
-    gap: 5px;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 150px;
+    gap: 10px;
+    display: none;
   }
   .header .menu-main {
     margin: 0;
@@ -1423,10 +1431,10 @@ html.with-fancybox body.hide-scrollbar {
   }
   .header .btn-menu {
     padding: 10px 15px;
-    -webkit-box-pack: start;
-    -ms-flex-pack: start;
-    justify-content: flex-start;
-    text-align: left;
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+    text-align: center;
   }
   .header .btn-menu:has(.active) ~ .menu {
     height: auto;
@@ -1748,6 +1756,20 @@ html.with-fancybox body.hide-scrollbar {
   .header .btn-menu:hover .button-menu-toggle,
   .header .btn-menu.active .button-menu-toggle {
     background: var(--clr-att);
+  }
+  .header .btn-action {
+    font-size: 1em;
+    gap: 10px;
+    padding-top: 4px;
+  }
+  .header .btn-action .button-ico {
+    width: 24px;
+    height: 24px;
+  }
+  .header .btn-action .button-ico img,
+  .header .btn-action .button-ico svg {
+    max-width: 24px;
+    max-height: 24px;
   }
   .content-outer-wrap {
     -webkit-box-orient: horizontal;
@@ -6921,10 +6943,26 @@ html.with-fancybox body.hide-scrollbar {
     width: 33.33%;
   }
   .info-complection-box .photo-inner-wrap:after {
-    display: none;
+    display: block;
+    left: 100%;
+    right: auto;
+    top: 0;
+    bottom: auto;
+    -webkit-transform: none;
+    transform: none;
+    rotate: 80deg;
+    translate: -80% 0;
   }
   .info-complection-box .photo-inner-wrap .elm-photo:after {
-    display: none;
+    top: auto;
+    left: 100%;
+    bottom: 0;
+    -webkit-transform: none;
+    transform: none;
+    rotate: 100deg;
+    translate: -80% 20%;
+    width: 50%;
+    z-index: 6;
   }
   .main-slider-box .box-inner-wrap {
     -webkit-box-orient: vertical;
@@ -7022,6 +7060,11 @@ html.with-fancybox body.hide-scrollbar {
   }
   .title-box .title-wrap .arrow-second.arrow-second-top-right:before {
     margin-left: -20rem;
+  }
+  .info-complection-box .photo-inner-wrap:after {
+    left: 50%;
+    rotate: 130deg;
+    translate: 0 100%;
   }
 }
 @media (min-width: 640px) {
